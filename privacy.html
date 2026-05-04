@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad — iTurn</title>
+  <style>
+    :root {
+      --fg: #111;
+      --muted: #555;
+      --bg: #fff;
+      --accent: #0a84ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #f2f2f2; --muted: #a8a8a8; --bg: #111; --accent: #0a84ff; }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      color: var(--fg);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.2em; }
+    h2 { font-size: 1.2rem; margin-top: 2em; }
+    p, li { color: var(--fg); }
+    .meta { color: var(--muted); font-size: 0.9em; margin-bottom: 2em; }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2em; }
+    code { background: rgba(127,127,127,.15); padding: 1px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidad de iTurn</h1>
+  <p class="meta">Última actualización: mayo 2026 · Responsable: Daniel Benito (idanideveloper@gmail.com)</p>
+
+  <h2>Resumen en una línea</h2>
+  <p>iTurn no recopila, no envía y no comparte ninguno de tus datos. Todo se guarda exclusivamente en tu dispositivo.</p>
+
+  <h2>Qué datos trata la app</h2>
+  <p>iTurn trata únicamente la información que tú introduces o importas:</p>
+  <ul>
+    <li>Turnos de trabajo (importados desde tu PDF o introducidos a mano)</li>
+    <li>Tipos de ausencia que configuras (vacaciones, asuntos propios, etc.)</li>
+    <li>Tarifas y configuración salarial que tú introduces</li>
+    <li>Recordatorios y notas que añades</li>
+  </ul>
+  <p>Estos datos se almacenan <strong>solo en tu dispositivo</strong> mediante SwiftData (iOS) o Room (Android). No se envían a ningún servidor propio ni de terceros.</p>
+
+  <h2>Permisos del sistema</h2>
+  <ul>
+    <li><strong>Notificaciones</strong>: para los recordatorios que tú programes. Solo se generan localmente.</li>
+    <li><strong>Face ID / huella</strong> (opcional): si activas el bloqueo biométrico, se usa solo para desbloquear la app.</li>
+    <li><strong>Acceso a archivos</strong>: solo cuando eliges un PDF para importar. La app lee el PDF en local y no lo sube a ningún sitio.</li>
+  </ul>
+
+  <h2>Pago y compras dentro de la app</h2>
+  <p>iTurn ofrece una compra única (pago dentro de la app) que desbloquea la importación de PDF. La transacción la procesa Apple (App Store) o Google (Play Store) según tu plataforma. iTurn no recibe ni almacena tu información de pago.</p>
+
+  <h2>Backups</h2>
+  <p>Si activas el backup en iCloud (iOS) o Google Drive (Android), tus datos se cifran y se guardan en tu propia cuenta personal. iTurn no tiene acceso a esos backups.</p>
+
+  <h2>Reportes opcionales por correo</h2>
+  <p>Si decides usar las opciones <em>"Reportar error de PDF"</em>, <em>"Algo va mal con mis turnos"</em> o <em>"Sugerir mejora"</em>, se abrirá tu app de correo con un mensaje pre-rellenado dirigido a <code>idanideveloper@gmail.com</code>. El envío es voluntario y manual: tú decides qué se envía y puedes editarlo o cancelarlo. Si adjuntas tu PDF original, se usará exclusivamente para reproducir y arreglar el problema reportado.</p>
+
+  <h2>Datos de terceros</h2>
+  <p>iTurn no integra SDKs de analítica, publicidad ni rastreo. No usa Firebase Analytics, Google Analytics, Facebook SDK, AppsFlyer, Adjust ni similares. El icono de las apps recomendadas en la sección "Mis apps" se sirve desde el repositorio público de Apple (App Store CDN) y solo expone la información estándar de cualquier petición HTTP (IP, user agent), no datos personales.</p>
+
+  <h2>Menores</h2>
+  <p>iTurn está dirigida a personas adultas que trabajan a turnos. No solicita ni trata datos de menores.</p>
+
+  <h2>Borrado de datos</h2>
+  <p>Para borrar todos tus datos basta con desinstalar la app. Si tenías backup activo, recuerda eliminarlo también desde tu cuenta de iCloud o Google Drive.</p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si actualizo esta política te informaré dentro de la app o aquí mismo, manteniendo la fecha de actualización al inicio.</p>
+
+  <h2>Contacto</h2>
+  <p>Cualquier duda sobre privacidad: <a href="mailto:idanideveloper@gmail.com">idanideveloper@gmail.com</a>.</p>
+</body>
+</html>
