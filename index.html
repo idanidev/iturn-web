@@ -4,17 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>iTurn — Calendario laboral en tu iPhone</title>
+<link rel="icon" type="image/png" href="iturn-icon.png">
+<link rel="apple-touch-icon" href="iturn-icon.png">
 <style>
 :root { --fg:#111; --muted:#555; --bg:#fff; --accent:#0a84ff; }
-@media (prefers-color-scheme:dark){:root{--fg:#f2f2f2;--muted:#a8a8a8;--bg:#111;}}
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;max-width:720px;margin:0 auto;padding:48px 20px;color:var(--fg);background:var(--bg);line-height:1.55;text-align:center;}
-h1{font-size:2.2rem;}
-.tag{color:var(--muted);}
-a{color:var(--accent);}
-ul{list-style:none;padding:0;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;}
+@media (prefers-color-scheme:dark){:root{--fg:#f2f2f2;--muted:#a8a8a8;--bg:#0c0c0e;}}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;max-width:720px;margin:0 auto;padding:64px 20px;color:var(--fg);background:var(--bg);line-height:1.55;text-align:center;}
+img.logo{width:128px;height:128px;border-radius:28px;box-shadow:0 12px 32px -8px rgba(0,0,0,.25);margin-bottom:24px;}
+h1{font-size:2.4rem;margin:0 0 .2em;letter-spacing:-0.02em;}
+.tag{color:var(--muted);font-size:1.1rem;margin-top:0;}
+a{color:var(--accent);text-decoration:none;font-weight:500;}
+a:hover{text-decoration:underline;}
+ul{list-style:none;padding:0;display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-top:32px;}
 </style>
 </head>
 <body>
+<img class="logo" src="iturn-icon.png" alt="iTurn">
 <h1>iTurn</h1>
 <p class="tag">Importa tu calendario laboral desde PDF y consúltalo en tu iPhone.</p>
 <ul>
